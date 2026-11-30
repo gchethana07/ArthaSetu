@@ -1,0 +1,26 @@
+services:
+  arthasetu:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: arthasetu-app
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+      ARTHASETU_DATA_DIR: /app/data
+      ARTHASETU_SESSION_SECRET: ${ARTHASETU_SESSION_SECRET:-}
+    volumes:
+      - arthasetu_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3000/api/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  arthasetu_data:

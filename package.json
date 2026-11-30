@@ -1,0 +1,31 @@
+{
+  "name": "arthasetu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ArthaSetu – Your Voice, Your Money, Your Financial Memory",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/engine/__tests__/memoryEngine.test.ts src/engine/__tests__/intentParser.test.ts src/engine/__tests__/voiceEndToEnd.test.ts src/engine/__tests__/financialQA.test.ts src/engine/__tests__/timelineEngine.test.ts src/engine/__tests__/dashboardAnalytics.test.ts src/engine/__tests__/demoJourney.test.ts src/server/__tests__/storageAndAuth.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.2.8",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3"
+  }
+}

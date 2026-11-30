@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+
+:root {
+  /* Surfaces — Warm-neutral alabaster & crisp paper */
+  --bg-canvas: #FAF9F5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #F3F1EA;
+  --bg-surface-subtle: #F7F6F1;
+
+  /* Primary Accent — Deep Forest Green & Muted Teal */
+  --accent-forest: #114B3A;
+  --accent-forest-hover: #0C3A2C;
+  --accent-teal: #1A6B5A;
+  --accent-tint: #E9F2EE;
+  --accent-tint-border: #C8DDD4;
+
+  /* Typography — Dark, calm, high-contrast ink */
+  --ink-primary: #141B18;
+  --ink-secondary: #47544F;
+  --ink-muted: #6E7B76;
+
+  /* Borders & Hairlines */
+  --border-subtle: #E6E3DA;
+  --border-hairline: #EFECE5;
+
+  /* Financial Semantics */
+  --status-settled-bg: #EAF3EE;
+  --status-settled-ink: #114B3A;
+  --status-upcoming-bg: #EDF4F6;
+  --status-upcoming-ink: #1C5D6B;
+  --status-pending-bg: #FBF4E4;
+  --status-pending-ink: #8C5E14;
+  --status-overdue-bg: #FBECEB;
+  --status-overdue-ink: #9E332B;
+
+  /* Subtle elevation */
+  --shadow-card: 0 1px 2px rgba(20, 27, 24, 0.03), 0 6px 20px -10px rgba(17, 75, 58, 0.08);
+  --shadow-mic: 0 8px 24px -6px rgba(17, 75, 58, 0.32);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-currency {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.015em;
+}
+
+@keyframes gentle-ring {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+
+.voice-ring {
+  animation: gentle-ring 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
